@@ -6,7 +6,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 const name = readdirSync("/input")[0];
 let text = readFileSync("/input/" + name, "latin1");
 
-if (text.indexOf("_") !== -1)
+if (text.indexOf("k_") !== -1)
   text = text.replace(/(?:sk|pk|mfk)_[A-Za-z0-9_-]{12,}/g, "[KEY]");
 if (text.indexOf("@") !== -1)
   text = text.replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, "[EMAIL]");
